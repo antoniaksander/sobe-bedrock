@@ -47,8 +47,9 @@ composer install                  # WP core, Sobe Theme, and dependencies
 cp .env.example .env              # then fill in DB creds, WP_HOME, and salts
 # generate salts: https://roots.io/salts.html
 
-# build the theme's front-end assets
+# build the theme (it boots Acorn from its own vendor, then builds assets)
 cd web/app/themes/sobe-theme
+composer install
 npm install
 npm run build
 ```
